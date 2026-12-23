@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #17232e;
+  --color-mist: #f3f6f7;
+  --color-line: #dbe3e6;
+  --color-accent: #0f6e5c;
+}
+
+@layer components {
+  .field { @apply w-full rounded-md border border-line bg-white px-3 py-2 text-base outline-accent; }
+  .btn, .btn-primary { @apply cursor-pointer rounded-md px-3 py-2 text-sm font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-40; }
+  .btn { @apply hover:bg-mist; }
+  .btn-primary { @apply bg-accent text-white hover:bg-ink; }
+}
